@@ -80,11 +80,24 @@
         <h2>Transfer money</h2>
         <p>it will transfer money if you have sufficient balance only</p>
         <form class="form form--transfer">
-          <input type="text" class="form__input form__input--to" />
-          <input type="number" class="form__input form__input--amount" />
+          <div>
+            <label class="form__label">Transfer to</label>
+            <input
+              type="text"
+              placeholder="enter user"
+              class="form__input form__input--to"
+            />
+          </div>
+          <div>
+            <label class="form__label">Amount</label>
+            <input
+              type="number"
+              placeholder="enter Amount"
+              class="form__input form__input--amount"
+            />
+          </div>
+
           <button class="form__btn form__btn--transfer">&rarr;</button>
-          <label class="form__label">Transfer to</label>
-          <label class="form__label">Amount</label>
         </form>
       </div>
 
@@ -93,9 +106,16 @@
         <h2>Request loan</h2>
         <p>you must have 10% of the loan amount in your balance only</p>
         <form class="form form--loan">
-          <input type="number" class="form__input form__input--loan-amount" />
+          <div>
+            <label class="form__label form__label--loan">Loan Amount</label>
+
+            <input
+              type="number"
+              placeholder="enter amount "
+              class="form__input form__input--loan-amount"
+            />
+          </div>
           <button class="form__btn form__btn--loan">&rarr;</button>
-          <label class="form__label form__label--loan">Amount</label>
         </form>
       </div>
 
@@ -103,15 +123,25 @@
       <div class="operation operation--close">
         <h2>Close account</h2>
         <form class="form form--close">
-          <input type="text" class="form__input form__input--user" />
-          <input
-            type="password"
-            maxlength="6"
-            class="form__input form__input--pin"
-          />
+          <div>
+            <label class="form__label">Confirm user</label>
+
+            <input
+              type="text"
+              placeholder="Confirm user"
+              class="form__input form__input--user"
+            />
+          </div>
+          <div>
+            <label class="form__label">Confirm PIN</label>
+            <input
+              type="password"
+              maxlength="6"
+              placeholder="confirm Password"
+              class="form__input form__input--pin"
+            />
+          </div>
           <button class="form__btn form__btn--close">&rarr;</button>
-          <label class="form__label">Confirm user</label>
-          <label class="form__label">Confirm PIN</label>
         </form>
       </div>
 

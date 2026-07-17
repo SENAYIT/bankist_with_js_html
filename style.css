@@ -238,6 +238,9 @@ h2 {
   grid-template-rows: auto auto;
   gap: 0.4rem 1rem;
 }
+.form div {
+  margin-top: 0.5rem;
+}
 
 /* Exceptions for interst */
 .form.form--loan {
@@ -294,4 +297,176 @@ h2 {
 
 .timer {
   font-weight: 600;
+}
+
+/* for mobile version */
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  /* NAVBAR */
+  nav {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 1rem;
+  }
+
+  .welcome {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .logo {
+    height: 4rem;
+  }
+
+  .login {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .login__input {
+    width: 10rem;
+    font-size: 1.4rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .login__btn {
+    font-size: 2rem;
+  }
+
+  /* MAIN APP */
+  .app {
+    width: 100%;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  /* BALANCE */
+  .balance {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .balance__label {
+    font-size: 1.8rem;
+  }
+
+  .balance__date {
+    font-size: 1.2rem;
+  }
+
+  .balance__value {
+    font-size: 3.2rem;
+  }
+
+  /* MOVEMENTS */
+  .movements {
+    width: 100%;
+    max-height: 40rem;
+    overflow-y: auto;
+  }
+
+  .movements__row {
+    padding: 1.5rem 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+  }
+
+  .movements__type {
+    font-size: 1rem;
+    margin-right: 0.5rem;
+  }
+
+  .movements__date {
+    font-size: 1rem;
+  }
+
+  .movements__value {
+    width: 100%;
+    text-align: right;
+    font-size: 1.5rem;
+  }
+
+  /* SUMMARY */
+  .summary {
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 0;
+  }
+
+  .summary__value {
+    font-size: 1.8rem;
+    margin-right: 1rem;
+  }
+
+  .btn--sort {
+    margin-left: 0;
+  }
+
+  /* OPERATIONS */
+  .operation {
+    padding: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  /* FORMS */
+  .form,
+  .form.form--loan {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .form__input {
+    font-size: 1.4rem;
+    padding: 0.8rem;
+  }
+
+  .form__label {
+    font-size: 1.2rem;
+  }
+
+  .form__btn {
+    height: 4rem;
+    font-size: 1.6rem;
+  }
+
+  .logout-timer {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 400px) {
+  .welcome {
+    font-size: 1.4rem;
+  }
+
+  .balance__value {
+    font-size: 2.8rem;
+  }
+
+  .movements__row {
+    padding: 1.2rem;
+  }
+
+  .operation {
+    padding: 1.5rem;
+  }
+
+  .login__input {
+    width: 8rem;
+  }
 }
