@@ -50,6 +50,7 @@ const labelSumOut = document.querySelector('.summary__value--out');
 const labelSumInterest = document.querySelector('.summary__value--interest');
 const labelTimer = document.querySelector('.timer');
 
+const loginFormContainer = document.querySelector('.login');
 const containerApp = document.querySelector('.app');
 const containerMovements = document.querySelector('.movements');
 
@@ -168,6 +169,7 @@ btnLogin.addEventListener('click', function (e) {
       currentAccount.owner.split(' ')[0]
     }`;
     containerApp.style.opacity = 1;
+    loginFormContainer.style.opacity = 0;
 
     // Clear input fields
     inputLoginUsername.value = inputLoginPin.value = '';
@@ -244,6 +246,7 @@ btnClose.addEventListener('click', function (e) {
 
 // // for sorting button functionality
 let sorted = false;
+
 btnSort.addEventListener('click', function (e) {
   e.preventDefault();
   displayMovements(currentAccount.movements, !sorted);

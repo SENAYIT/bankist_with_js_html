@@ -1,0 +1,19 @@
+for login use the first letter of name and fathername
+
+list of login
+user1
+user- JS 
+pin -1111
+
+user2
+user- JD 
+pin -2222
+
+user3
+user- STW 
+pin -3333
+
+user4
+user- SS 
+pin -4444
+
