@@ -111,7 +111,7 @@ Bankist/
 1. Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/SENAYIT/bankist_with_js_html.git
 ```
 
 2. Open the project folder.
@@ -149,8 +149,7 @@ The application includes responsive CSS styling so that the interface can adapt 
 Computer Engineering Graduate | Frontend Developer
 
 * GitHub: https://github.com/SENAYIT/
-* LinkedIn: [Add your LinkedIn profile]
-* Portfolio: [Add your Portfolio URL]
+
 
 ```
 
